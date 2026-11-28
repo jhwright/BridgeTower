@@ -27,7 +27,6 @@ Do not add a fixed stage, contain scaling, or letterboxing to the live sign.
 - `docs/brightness.md`: dimming levels, operation, and controller access limitations.
 
 `slides.json`, the CSV, poetry HTML, and test HTML are legacy files. They are not in the active rotation.
-The old `.claude/skills/update-sign.md` describes that legacy engine. Do not regenerate the current page from those instructions.
 
 ## Local verification
 
